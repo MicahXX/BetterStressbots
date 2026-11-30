@@ -18,7 +18,7 @@ java {
 }
 
 tasks.compileJava {
-    options.release.set(26)
+    options.release.set(25)
 }
 
 tasks.shadowJar {
