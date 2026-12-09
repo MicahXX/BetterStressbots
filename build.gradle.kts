@@ -19,7 +19,7 @@ tasks.register<Sync>("buildAll") {
     group = "build"
     description = "Build all version jars and collect in build/dist"
 
-    dependsOn(":v1_21:assemble", ":v1_21_11:assemble", ":v26.1.x:assemble", ":v26.2:assemble", ":v26.3:assemble")
+    dependsOn(":v1_21:assemble", ":v1_21_11:assemble", ":v26.1.x:assemble", ":v26.2:assemble", ":v26.3:assemble", ":v26.4:assemble")
 
     from(project(":v1_21").layout.buildDirectory.dir("libs")) {
         include("*-reobf.jar")
@@ -34,6 +34,9 @@ tasks.register<Sync>("buildAll") {
         include("BetterStresstestbots-*.jar")
     }
     from(project(":v26.3").layout.buildDirectory.dir("libs")) {
+        include("BetterStresstestbots-*.jar")
+    }
+    from(project(":v26.4").layout.buildDirectory.dir("libs")) {
         include("BetterStresstestbots-*.jar")
     }
 

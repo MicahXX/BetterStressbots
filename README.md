@@ -31,6 +31,7 @@ Drop the correct jar for your server version into your `plugins/` folder and res
 | `BetterStresstestbots-x.x.x-26.1.x.jar` | 26.1.x |
 | `BetterStresstestbots-x.x.x-26.2.jar` | 26.2 |
 | `BetterStresstestbots-x.x.x-26.3.jar` | 26.3 |
+| `BetterStresstestbots-x.x.x-26.4.jar` | 26.4 |
 
 Add this to your `server.properties`:
 
